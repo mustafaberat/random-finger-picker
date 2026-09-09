@@ -1,7 +1,7 @@
 name: random_finger_picker
 description: A simple random finger picker game.
 publish_to: 'none'
-version: 2.0.1+6
+version: 3.0.0+7
 
 environment:
   sdk: '>=3.0.0 <4.0.0'
