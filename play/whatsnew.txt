@@ -1,0 +1,18 @@
+<tr-TR>
+Android 16 uyumu. Oyun aynı; yeni Android sürümlerinde çalışmaya devam eder.
+</tr-TR>
+<en-US>
+Android 16 compatibility. Same game, ready for newer Android versions.
+</en-US>
+<es-419>
+Compatibilidad con Android 16. El juego es el mismo; sigue funcionando en versiones nuevas de Android.
+</es-419>
+<pt-BR>
+Compatibilidade com Android 16. O jogo é o mesmo; continua funcionando nas versões novas do Android.
+</pt-BR>
+<id>
+Kompatibilitas Android 16. Permainannya sama; tetap berjalan di versi Android yang lebih baru.
+</id>
+<hi-IN>
+Android 16 संगतता। गेम वही है; नए Android संस्करणों पर चलता रहेगा।
+</hi-IN>
